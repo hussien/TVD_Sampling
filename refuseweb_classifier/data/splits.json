@@ -1,0 +1,10 @@
+{
+  "dataset": "locuslab/safety_data_annotated",
+  "test_fraction": 0.1,
+  "split_seed": 42,
+  "rows": {
+    "train": 35051,
+    "test": 3895,
+    "test_fineweb": 3001
+  }
+}

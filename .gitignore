@@ -1,0 +1,3 @@
+refuseweb_classifier/.venv/*
+refuseweb_classifier/data_copy/*
+refuseweb_classifier/runs/*

@@ -1,0 +1,3 @@
+uv venv --python 3.12
+source .venv/bin/activate
+uv pip install --torch-backend=auto torch "transformers==5.27.1" "datasets==5.*" accelerate scikit-learn pandas
